@@ -1,0 +1,22 @@
+ul{
+display: flex;
+justify-content: space-around;
+
+}
+#home{
+display: flex;
+border: 200px;
+width: 300px;
+}
+#kar{
+    display: flex;
+    bottom: 200px;
+    width: 300px;
+    color: cadetblue;
+}
+#pok{
+display: flex;
+border: 200px;
+width: 300px;
+color: blue;
+}
